@@ -1,20 +1,20 @@
 {
-  "name": "trec_car_tools",
-  "package": "trec-car-tools",
-  "version": "1.0.0",
-  "title": "مكتبة trec_car_tools — مكتبة trec_car للغة APL للغة APL",
-  "description": "مكتبة trec_car للغة APL. كلمات عربية للغة APL تلف حزمة trec_car.",
-  "entry": "trec_car_tools_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "trec-car-tools"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "trec_car_tools"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-trec_car_tools"
+ "name": "trec_car_tools",
+ "package": "trec-car-tools",
+ "version": "1.0.0",
+ "title": "مكتبة trec_car_tools للغة APL",
+ "description": "مكتبة trec_car للغة APL. كلمات عربية للغة APL تلف حزمة trec_car.",
+ "entry": "trec_car_tools_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "trec-car-tools"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "trec_car_tools"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-trec_car_tools"
 }
